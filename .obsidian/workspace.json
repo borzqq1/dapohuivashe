@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Шаблон Obsidian/Laboratory works/deadline 1/LR №5.md",
+                "file": "Шаблон Obsidian/Laboratory works/deadline 1/LR №7.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LR №5"
+              "title": "LR №7"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Шаблон Obsidian/Laboratory works/deadline 1/LR №5.md",
+                "file": "Шаблон Obsidian/Laboratory works/deadline 1/LR №7.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Шаблон Obsidian/Laboratory works/deadline 1/LR №5.md",
+                "file": "Шаблон Obsidian/Laboratory works/deadline 1/LR №7.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Шаблон Obsidian/Laboratory works/deadline 1/LR №5.md",
+                "file": "Шаблон Obsidian/Laboratory works/deadline 1/LR №7.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -188,19 +188,20 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "97f619e057acb63e",
+  "active": "555c178f9f6ae5b5",
   "lastOpenFiles": [
+    "Шаблон Obsidian/Отчеты/lab7/6.py",
+    "Шаблон Obsidian/Отчеты/lab7/5.py",
+    "Шаблон Obsidian/Отчеты/lab7/4.py",
+    "Шаблон Obsidian/Отчеты/lab7/3.py",
+    "Шаблон Obsidian/Отчеты/lab7/2.py",
+    "Шаблон Obsidian/Отчеты/lab7/1.py",
+    "Шаблон Obsidian/Отчеты/lab7",
+    "Шаблон Obsidian/Laboratory works/deadline 1/LR №5.md",
     "Шаблон Obsidian/Отчеты/lab6/5.py",
     "Шаблон Obsidian/Отчеты/lab6/4.py",
     "Шаблон Obsidian/Отчеты/lab6/3.py",
     "Шаблон Obsidian/Отчеты/lab6/2.py",
-    "Шаблон Obsidian/Отчеты/lab6/1.py",
-    "Шаблон Obsidian/Отчеты/lab6",
-    "Шаблон Obsidian/Отчеты/lab5/5.py",
-    "Шаблон Obsidian/Отчеты/lab5/4.py",
-    "Шаблон Obsidian/Отчеты/lab5/3.py",
-    "Шаблон Obsidian/Отчеты/lab5/2.py",
-    "Шаблон Obsidian/Отчеты/lab5/1.py",
     "Шаблон Obsidian/Laboratory works/deadline 1/LR №4 (Домашнее задание).md"
   ]
 }
